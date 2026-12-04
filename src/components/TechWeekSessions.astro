@@ -1,5 +1,6 @@
 ---
 import TestimonialVideos from './TestimonialVideos.astro';
+import { TEXAS_SESSIONS } from '../data/texas-testimonials';
 import { SF_TESTIMONIAL_VIDEOS, SINGAPORE_TESTIMONIAL_VIDEOS } from '../data/testimonials';
 
 interface SessionVideo {
@@ -130,6 +131,21 @@ const { showcase, videos, photo } = Astro.props;
         />
       </figure>
     </div>
+    {TEXAS_SESSIONS.map((session) => (
+      <section class="additional-testimonials" id={`${session.id}-takeaways`} aria-labelledby={`${session.id}-takeaways-heading`}>
+        <h3 id={`${session.id}-takeaways-heading`}>{session.title}</h3>
+        {session.videos.length > 0 && <TestimonialVideos videos={session.videos} group={session.title} />}
+        {session.photo && (
+          <figure class="session-photo">
+            <img src={session.photo.src}
+              srcset={`${session.photo.small} 768w, ${session.photo.src} 1536w`}
+              sizes="(max-width: 968px) calc(100vw - 40px), 928px"
+              alt={session.photo.alt} width={session.photo.width} height={session.photo.height}
+              loading="lazy" decoding="async" />
+          </figure>
+        )}
+      </section>
+    ))}
   </div>
 </section>
 
