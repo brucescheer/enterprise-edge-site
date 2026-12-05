@@ -30,7 +30,7 @@ export const TEXAS_SESSIONS = [
     videos: [
       { id: '1252752697', duration: '52 seconds', thumbnail: 'https://i.vimeocdn.com/video/2233987178-7de64ede1e0aa7ba8bcf298c068fac4efa842de2d59803ce06859306fc9a90bc-d_480x854?region=us' },
       { id: '1252752706', duration: '38 seconds', thumbnail: 'https://i.vimeocdn.com/video/2233986581-f459a5036ade66c51a169c334c0c967e1992e7b1627c1d9a5a071938899d56e2-d_480x854?region=us' },
-      { id: '1252752705', duration: '17 seconds', thumbnail: '/assets/texas/posters/austin-3.webp' },
+      { id: '1252752705', duration: '17 seconds', thumbnail: '/assets/texas/posters/austin-3-portrait.webp' },
     ],
     photo: groupPhoto('austin', 'Austin', 1152),
   },
